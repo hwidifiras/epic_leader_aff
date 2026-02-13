@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejoindre - Epik Leaders ISIMS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .contact-hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6rem 2rem 4rem;
+            overflow: hidden;
+        }
+
+        .contact-hero .bgimg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        .contact-hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(197, 24, 46, 0.9) 0%, rgba(1, 72, 98, 0.9) 100%);
+            z-index: 1;
+        }
+
+        .form-container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 600px;
+            background: rgba(249, 255, 254, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(249, 255, 254, 0.2);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .form-container h1 {
+            color: #f9fffe;
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            text-align: center;
+            text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .form-container p {
+            color: #fff9f9;
+            font-size: 1.1rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: #f9fffe;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 12px;
+            border: 2px solid rgba(249, 255, 254, 0.3);
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            color: #f9fffe;
+            font-size: 1rem;
+            font-family: 'Roboto', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(249, 255, 254, 0.6);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #f9fffe;
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 0 20px rgba(249, 255, 254, 0.3);
+        }
+
+        .form-group select {
+            cursor: pointer;
+        }
+
+        .form-group select option {
+            background: #1d1c1c;
+            color: #f9fffe;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(135deg, #c5182e 0%, #a01424 100%);
+            color: #f9fffe;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 25px rgba(197, 24, 46, 0.4);
+            letter-spacing: 0.5px;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(135deg, #f9fffe 0%, #fff9f9 100%);
+            color: #c5182e;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(197, 24, 46, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .form-container {
+                padding: 2rem 1.5rem;
+            }
+
+            .form-container h1 {
+                font-size: 2rem;
+            }
+
+            .form-container p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a href="acceuil.html" class="back-arrow" title="Retour à l'accueil">
+        ←
+    </a>
+
+    <nav id="navbar">
+        <div class="logo">
+            <img src="media/isms-removebg-preview.png" alt="Epik Leaders Logo">
+        </div>
+        <ul id="nav-menu">
+            <li><a href="acceuil.html">Accueil</a></li>
+            <li><a href="africa.html">Epik Leaders Africa</a></li>
+            <li><a href="tunisia.html">Epik Leaders Tunisie</a></li>
+            <li><a href="isims.html">Epik Leaders ISIMS</a></li>
+            <li><a href="recrutement.html">Contact</a></li>
+        </ul>
+        <div class="burger-menu" id="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <section class="contact-hero">
+            <img src="media/Mosaique-EPIK-100.jpeg" alt="Background" class="bgimg">
+
+            <div class="form-container">
+                <h1>Rejoignez Epik Leaders ISIMS</h1>
+                <p>Intègre une communauté ambitieuse, développe ton leadership et participe à des projets à fort impact.
+                </p>
+
+                <form id="recruitment-form">
+                    <div class="form-group">
+                        <label for="fullname">Nom complet *</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Votre nom complet" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="votre.email@exemple.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+216 XX XXX XXX">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Département souhaité *</label>
+                        <select id="department" name="department" required>
+                            <option value="">Choisissez un département</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="rh">Ressources Humaines</option>
+                            <option value="bd">Business & Development</option>
+                            <option value="event">Événementiel</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motivation">Pourquoi voulez-vous rejoindre Epik Leaders ? *</label>
+                        <textarea id="motivation" name="motivation" placeholder="Partagez votre motivation..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Postuler Maintenant</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h3>Epik Leaders ISIMS</h3>
+                <p>Développe ton leadership et participe à des projets à fort impact.</p>
+            </div>
+
+            <div class="footer-center">
+                <h4>Liens utiles</h4>
+                <ul>
+                    <li><a href="recrutement.html">Recrutement</a></li>
+                    <li><a href="africa.html">Epik Leaders Africa</a></li>
+                    <li><a href="tunisia.html">Epik Leaders Tunisia</a></li>
+                    <li><a href="isims.html">Epik Leaders ISIMS</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-right">
+                <h4>Contact</h4>
+                <p>Email : contact@epikleaders.com</p>
+                <p>Téléphone : +216 27 602 247<br>+216 56 547 092</p>
+                <p>Adresse : ISIMS, Sfax, Tunisie</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Epik Leaders ISIMS - Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <script>
+        // Burger Menu Toggle
+        const burgerMenu = document.getElementById('burger-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        burgerMenu.addEventListener('click', () => {
+            burgerMenu.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('#nav-menu a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                burgerMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Form submission
+        const form = document.getElementById('recruitment-form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Merci pour votre candidature ! Nous vous contacterons bientôt.');
+            form.reset();
+        });
+    </script>
+</body>
+
+</html>
